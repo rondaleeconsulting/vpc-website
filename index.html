@@ -594,6 +594,42 @@
       border-top: 1px solid var(--border);
     }
 
+    /* ── Next Single callout ── */
+    .next-single {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      padding: 2rem 2.5rem;
+      background: var(--bg-lifted);
+      border: 1px solid var(--accent-gold);
+      margin-bottom: 3rem;
+    }
+
+    .next-single-info .ns-eyebrow {
+      font-size: 0.62rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      margin-bottom: 0.6rem;
+    }
+
+    .next-single-info .ns-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.4rem, 3vw, 1.9rem);
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.15;
+    }
+
+    .next-single-info .ns-meta {
+      margin-top: 0.4rem;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      letter-spacing: 0.05em;
+    }
+
     /* ── Featured EP Card ── */
     .ep-card {
       display: grid;
@@ -1519,6 +1555,16 @@
   <section id="music">
     <p class="section-label">Music</p>
     <h2 class="section-title">Discography</h2>
+
+    <!-- Next Single -->
+    <div class="next-single">
+      <div class="next-single-info">
+        <p class="ns-eyebrow">New Single · Pre-Save</p>
+        <p class="ns-title">Throw Us to the Wolves</p>
+        <p class="ns-meta">Releases December 1, 2026</p>
+      </div>
+      <a href="https://symphonic.fm/throw-us-to-the-wolves" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Pre-Save</a>
+    </div>
 
     <!-- Featured EP -->
     <article class="ep-card" aria-label="Debut EP: 3 Walls & A Call">
