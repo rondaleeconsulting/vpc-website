@@ -599,40 +599,15 @@
       background: var(--bg-deep);
       border-top: 1px solid var(--border);
       padding: 3rem 8vw;
+      text-align: center;
     }
 
-    .next-single {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1.5rem;
-      padding: 2rem 2.5rem;
-      background: var(--bg-lifted);
-      border: 1px solid var(--accent-gold);
+    .presave-video {
+      margin: 0 auto;
     }
 
-    .next-single-info .ns-eyebrow {
-      font-size: 0.62rem;
-      letter-spacing: 0.28em;
-      text-transform: uppercase;
-      color: var(--accent-gold);
-      margin-bottom: 0.6rem;
-    }
-
-    .next-single-info .ns-title {
-      font-family: var(--font-display);
-      font-size: clamp(1.4rem, 3vw, 1.9rem);
-      font-weight: 600;
-      color: var(--text-primary);
-      line-height: 1.15;
-    }
-
-    .next-single-info .ns-meta {
-      margin-top: 0.4rem;
-      font-size: 0.78rem;
-      color: var(--text-muted);
-      letter-spacing: 0.05em;
+    .presave-video-caption {
+      margin-bottom: 0;
     }
 
     /* ── Featured EP Card ── */
@@ -1306,17 +1281,19 @@
 
 
   <!-- ================================================================
-       NEXT SINGLE
+       LEAD SINGLE VIDEO
   ================================================================ -->
   <section id="presave-band">
-    <div class="next-single">
-      <div class="next-single-info">
-        <p class="ns-eyebrow">New Single · Pre-Save</p>
-        <p class="ns-title">Throw Us to the Wolves</p>
-        <p class="ns-meta">Releases December 1, 2026</p>
-      </div>
-      <a href="https://symphonic.fm/throw-us-to-the-wolves" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Pre-Save</a>
+    <div class="live-video presave-video">
+      <iframe
+        src="https://www.youtube.com/embed/tFj7X946BwE"
+        title="Throw Us to the Wolves — Vanessa Parish Crooks"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen
+        loading="lazy">
+      </iframe>
     </div>
+    <p class="live-video-caption presave-video-caption">Throw Us to the Wolves — Lead Single Released December 1, 2026</p>
   </section>
 
 
