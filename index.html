@@ -691,6 +691,32 @@
       max-width: 46ch;
     }
 
+    .album-tracklist {
+      list-style: none;
+      columns: 2;
+      column-gap: 2rem;
+      margin-top: 0.3rem;
+    }
+    .album-tracklist li {
+      display: flex;
+      align-items: baseline;
+      gap: 0.7rem;
+      padding: 0.4rem 0;
+      border-bottom: 1px solid var(--border);
+      break-inside: avoid;
+    }
+    .t-num {
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      color: var(--accent-gold);
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+    .t-name {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
     /* Mock Spotify embed — styled dark player */
     .mock-player {
       background: #111;
@@ -793,7 +819,7 @@
 
     .singles-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       gap: 1.5rem;
       margin-bottom: 4.5rem;
     }
@@ -1156,6 +1182,7 @@
       .hero-socials  { left: 6vw; }
       .hero-scroll   { display: none; }
       .singles-grid  { grid-template-columns: 1fr; }
+      .album-tracklist { columns: 1; }
       .highlights    { grid-template-columns: 1fr; gap: 1.5rem; }
       .ep-card       { padding: 1.5rem; }
       .film-card     { padding: 1.5rem; }
@@ -1369,41 +1396,49 @@
     <p class="section-label">Music</p>
     <h2 class="section-title">Discography</h2>
 
-    <!-- Featured EP -->
-    <article class="ep-card" aria-label="Debut EP: 3 Walls & A Call">
-      <div class="ep-artwork" role="img" aria-label="EP artwork for 3 Walls & A Call">
-        <img src="assets/3-walls-ep-cover.jpeg" alt="3 Walls &amp; A Call — Vanessa Parish Crooks debut EP cover" style="width: 100%; display: block;">
+    <!-- Featured Album -->
+    <article class="ep-card" aria-label="Debut Album: Efflorescere">
+      <div class="ep-artwork" role="img" aria-label="Efflorescere — Vanessa Parish Crooks debut album cover">
+        <img src="assets/efflorescere-cover.jpg" alt="Efflorescere — Vanessa Parish Crooks debut album cover" style="width: 100%; display: block;">
       </div>
 
       <div class="ep-info">
-        <p class="ep-release-label">Featured Release</p>
-        <h3 class="ep-title">3 Walls &amp; A Call</h3>
-        <p class="ep-meta">Debut EP · 2023 · 5 Tracks</p>
+        <p class="ep-release-label">New Release</p>
+        <h3 class="ep-title">Efflorescere</h3>
+        <p class="ep-meta">Debut Album · December 11, 2026 · 11 Tracks</p>
 
-        <p class="ep-description">A debut that announces itself quietly — then doesn't let go. Five tracks that move between ache and clarity, between Cape Verdean memory and Lisbon pavement, in a voice that knows exactly when to whisper and when to break.</p>
+        <p class="ep-description">Eleven tracks of ache, devotion, and blooming — Vanessa's full-length debut, out December 11.</p>
 
-        <!-- Spotify embed -->
-        <iframe
-          src="https://open.spotify.com/embed/album/4srsnDg4RJ9fOWZSW6bhW6"
-          width="100%"
-          height="352"
-          frameborder="0"
-          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-          loading="lazy"
-          style="border-radius: 12px;">
-        </iframe>
+        <ol class="album-tracklist">
+          <li><span class="t-num">01</span><span class="t-name">Rigorous Ego</span></li>
+          <li><span class="t-num">02</span><span class="t-name">Throw Us to the Wolves</span></li>
+          <li><span class="t-num">03</span><span class="t-name">Flow</span></li>
+          <li><span class="t-num">04</span><span class="t-name">Space</span></li>
+          <li><span class="t-num">05</span><span class="t-name">So Easy</span></li>
+          <li><span class="t-num">06</span><span class="t-name">Asas de Papel</span></li>
+          <li><span class="t-num">07</span><span class="t-name">Molasses (feat. SPK)</span></li>
+          <li><span class="t-num">08</span><span class="t-name">Do You?</span></li>
+          <li><span class="t-num">09</span><span class="t-name">Sister's Interlude (feat. Ronda L. Lee, Maria Alves)</span></li>
+          <li><span class="t-num">10</span><span class="t-name">Germinando</span></li>
+          <li><span class="t-num">11</span><span class="t-name">Alma (Márcia Muhongo)</span></li>
+        </ol>
+      </div>
+    </article>
 
-        <nav class="ep-links" aria-label="Stream EP on">
+    <!-- Past Releases -->
+    <p class="singles-label">Past Releases</p>
+    <div class="singles-grid">
+
+      <article class="single-card">
+        <div class="single-artwork"><img src="assets/3-walls-ep-cover.jpeg" alt="3 Walls &amp; A Call artwork"></div>
+        <h4 class="single-title">3 Walls &amp; A Call</h4>
+        <p class="single-year">EP · 2023</p>
+        <nav class="platform-tags" aria-label="Stream 3 Walls & A Call on">
           <a href="https://open.spotify.com/artist/3yDJfYPzQHxXAHL9eqzaGD" target="_blank" rel="noopener noreferrer">Spotify</a>
           <a href="https://music.apple.com/pt/artist/vanessa-parish-crooks/1558352318" target="_blank" rel="noopener noreferrer">Apple Music</a>
           <a href="https://www.pandora.com/artist/vanessa-parish-crooks/ARtqjPfp6JJJVxq" target="_blank" rel="noopener noreferrer">Pandora</a>
         </nav>
-      </div>
-    </article>
-
-    <!-- Singles -->
-    <p class="singles-label">Singles</p>
-    <div class="singles-grid">
+      </article>
 
       <article class="single-card">
         <div class="single-artwork"></div>
